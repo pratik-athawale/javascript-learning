@@ -1,0 +1,10 @@
+.wrapper {
+    width: 800px;
+    border: 1px solid red;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
